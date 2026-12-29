@@ -660,7 +660,7 @@ fun SettingsScreen(
                 Text("关于织影壁纸 $appVersionLabel", color = p.textPrimary, fontSize = 19.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(12.dp))
                 Text(
-                    text = "织影壁纸（LoomWall）是一款纯净、原创的 Android 网页动态壁纸接收与播放工具。\n\n" +
+                    text = "织影壁纸（LoomWall）是一款轻量的 Android 网页动态壁纸接收与播放工具。\n\n" +
                         "· 隐私承诺：所有传输仅在你的局域网内点对点直传，无云端服务器、无广告、无数据收集。\n\n" +
                         "· 开源组件致谢：Jetpack Compose、Material 3、Kotlin Coroutines、ZXing Core。",
                     color = p.textSecondary,
