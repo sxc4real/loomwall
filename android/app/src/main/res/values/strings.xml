@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">织影壁纸</string>
+    <string name="brand_subtitle">LoomWall · 动态网页壁纸</string>
+    <string name="wallpaper_service_label">织影网页壁纸</string>
+    <string name="wallpaper_service_desc">渲染来自织影壁纸库的动态网页壁纸（支持 Spine / Live2D / HTML）</string>
+    <string name="tab_library">壁纸库</string>
+    <string name="tab_connect">连接电脑</string>
+    <string name="tab_settings">设置</string>
+    <string name="import_zip">导入 ZIP</string>
+    <string name="apply_wallpaper">设为桌面壁纸</string>
+    <string name="properties_btn">自定义选项</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LoomWall" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/lw_bg</item>
+        <item name="colorPrimary">@color/lw_accent</item>
+        <item name="colorOnPrimary">@color/lw_white</item>
+        <item name="colorSecondary">@color/lw_accent_alt</item>
+        <item name="colorSurface">@color/lw_surface</item>
+        <item name="colorOnSurface">@color/lw_text_primary</item>
+        <item name="colorSurfaceVariant">@color/lw_surface_high</item>
+        <item name="colorOnSurfaceVariant">@color/lw_text_secondary</item>
+        <item name="colorOutline">@color/lw_border</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Theme.LoomWall.Fullscreen" parent="Theme.LoomWall">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+
+    <style name="LoomWall.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/LoomWall.BottomSheetModal</item>
+    </style>
+
+    <style name="LoomWall.BottomSheetModal" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/lw_surface</item>
+        <item name="shapeAppearance">@style/LoomWall.SheetShape</item>
+    </style>
+
+    <style name="LoomWall.SheetShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">24dp</item>
+        <item name="cornerSizeTopRight">24dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+</resources>

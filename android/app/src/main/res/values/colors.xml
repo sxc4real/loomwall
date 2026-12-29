@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lw_bg">#0A0E18</color>
+    <color name="lw_bg_elevated">#111728</color>
+    <color name="lw_surface">#161E33</color>
+    <color name="lw_surface_high">#1E2942</color>
+    <color name="lw_border">#253352</color>
+    <color name="lw_accent">#56A8FF</color>
+    <color name="lw_accent_alt">#8A6DFF</color>
+    <color name="lw_accent_soft">#1E3156</color>
+    <color name="lw_online">#34D399</color>
+    <color name="lw_danger">#F87171</color>
+    <color name="lw_text_primary">#EEF3FC</color>
+    <color name="lw_text_secondary">#9AA8C4</color>
+    <color name="lw_text_muted">#667596</color>
+    <color name="lw_badge_bg">#B30A0E18</color>
+    <color name="lw_nav_bg">#E6131A2D</color>
+    <color name="lw_white">#FFFFFF</color>
+</resources>
